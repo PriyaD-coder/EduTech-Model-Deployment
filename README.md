@@ -26,7 +26,8 @@ Users can enter input values and get predictions from the trained model.
 ---
 
 ## Outcome
--
+-<img width="1488" height="906" alt="task16" src="https://github.com/user-attachments/assets/af0a3923-f39d-437e-af4c-0c26658fe719" />
+
 
 ## 🛠️ Tech Stack
 - Python
