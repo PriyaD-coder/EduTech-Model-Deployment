@@ -1,0 +1,7 @@
+Step,Title,Description
+1,Understand Problem,Goal is to deploy ML model as web app
+2,Load Trained Model,Use Pickle to load trained model
+3,Create Web App,Use Flask or Streamlit framework
+4,Take User Input,Create input form to accept user data
+5,Predict using Model,Send input to model for prediction
+6,Display Output,Show prediction result on UI
